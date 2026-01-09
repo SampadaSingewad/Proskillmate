@@ -1,0 +1,192 @@
+/* PAGE */
+.auth-page {
+  min-height: 100vh;
+  background: linear-gradient(
+      rgba(10, 12, 30, 0.7),
+      rgba(10, 12, 30, 0.7)
+    ),
+    url("../../../assets/images/login-bg.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* CARD */
+.login-card {
+  background: #ffffff;
+  max-width: 420px;
+  width: 100%;
+  padding: 36px;
+  border-radius: 16px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.25);
+  animation: fadeUp 0.6s ease;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* BRAND */
+.brand {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 800;
+  color: #4f46e5;
+  margin-bottom: 6px;
+}
+
+.brand span {
+  color: #e63946;
+}
+
+/* TEXT */
+.login-card h2 {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.sub-text {
+  text-align: center;
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+/* TOGGLE */
+.toggle {
+  display: flex;
+  background: #f3f4f6;
+  border-radius: 10px;
+  padding: 4px;
+  margin-bottom: 20px;
+}
+
+.toggle button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.toggle .active {
+  background: #4f46e5;
+  color: #fff;
+}
+
+/* LABEL */
+label {
+  font-size: 13px;
+  font-weight: 500;
+  margin-top: 14px;
+  display: block;
+  color: #374151;
+}
+
+/* INPUT */
+input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  transition: 0.25s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+/* BUTTONS */
+.primary-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: #fff;
+  border: none;
+  padding: 13px;
+  border-radius: 10px;
+  margin-top: 20px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(79, 70, 229, 0.4);
+}
+
+.outline-btn {
+  width: 100%;
+  background: transparent;
+  border: 1px solid #4f46e5;
+  color: #4f46e5;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.outline-btn:hover {
+  background: #eef2ff;
+}
+
+/* DIVIDER */
+.divider {
+  text-align: center;
+  margin: 26px 0 16px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.divider span {
+  background: #fff;
+  padding: 0 10px;
+}
+
+/* FOOTER LINKS */
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-top: 16px;
+}
+
+.footer-links a {
+  color: #6b7280;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #4f46e5;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .login-card {
+    padding: 24px;
+  }
+
+  .toggle {
+    flex-direction: column;
+  }
+}

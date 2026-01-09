@@ -1,0 +1,95 @@
+.dashboard-page {
+  background: #f8f9fb;
+  min-height: 100vh;
+  padding-top: 80px;
+}
+
+/* HERO */
+.dashboard-hero {
+  background: linear-gradient(135deg, #e63946, #ff8c8c);
+  padding: 70px 0;
+  color: #fff;
+}
+
+.dashboard-hero h1 {
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.dashboard-hero p {
+  font-size: 18px;
+  opacity: 0.95;
+}
+
+/* STATS */
+.dashboard-stats {
+  margin-top: -50px;
+}
+
+.stat-card {
+  background: #fff;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stat-card.gray {
+  background: #f2f2f2;
+}
+
+.stat-card h6 {
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.stat-card h3 {
+  margin-top: 8px;
+  font-weight: 700;
+}
+
+.stat-icon {
+  background: #ffe5e5;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 22px;
+}
+
+/* RECENT */
+.recent-section {
+  margin-top: 60px;
+}
+
+.recent-card {
+  position: relative;
+  width: 260px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.recent-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.progress-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #e63946;
+  color: #fff;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .dashboard-hero h1 {
+    font-size: 28px;
+  }
+}

@@ -1,0 +1,154 @@
+.roadmap-section {
+  padding: 100px 0;
+  background: linear-gradient(180deg, #f8fafc, #eef2ff);
+}
+
+/* BADGE */
+.roadmap-badge {
+  display: inline-block;
+  background: #eef2ff;
+  color: #4f46e5;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+/* LEFT CONTENT */
+.roadmap-title {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.2;
+}
+
+.roadmap-title span {
+  color: #4f46e5;
+}
+
+.roadmap-subtitle {
+  font-size: 1.05rem;
+  color: #4b5563;
+  margin: 18px 0 25px;
+  max-width: 520px;
+}
+
+.roadmap-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.roadmap-list li {
+  position: relative;
+  padding-left: 34px;
+  margin-bottom: 16px;
+  font-size: 1rem;
+  color: #374151;
+}
+
+.roadmap-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 22px;
+  height: 22px;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 22px;
+  font-size: 0.8rem;
+}
+
+/* ACCORDION */
+.accordion-box {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.08);
+}
+
+.accordion-item {
+  background: #f9fafb;
+  padding: 18px 20px;
+  margin-bottom: 14px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  border: 1px solid transparent;
+}
+
+.accordion-item.active {
+  background: #ffffff;
+  border-color: #e0e7ff;
+}
+
+.accordion-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* HEADER */
+.accordion-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.step-number {
+  width: 34px;
+  height: 34px;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: #ffffff;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.accordion-header h6 {
+  flex: 1;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.arrow {
+  font-size: 1.3rem;
+  color: #4f46e5;
+}
+
+/* BODY */
+.accordion-body {
+  margin-top: 12px;
+  padding-left: 48px;
+}
+
+.accordion-body p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .roadmap-title {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .roadmap-section {
+    padding: 70px 0;
+  }
+
+  .accordion-box {
+    padding: 25px;
+  }
+}

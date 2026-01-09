@@ -1,0 +1,88 @@
+/* HEADER */
+.pp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 40px;
+  border-bottom: 1px solid #e5e5e5;
+  background: #fff;
+}
+
+.pp-logo {
+  height: 36px;
+}
+
+.pp-header-right a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.btn-login {
+  background: #e53935;
+  color: #fff !important;
+  padding: 6px 16px;
+  border-radius: 20px;
+}
+
+/* BACK */
+.pp-back {
+  text-align: center;
+  margin: 15px 0;
+}
+
+.pp-back a {
+  color: #666;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* CONTENT */
+.pp-container {
+  max-width: 760px;
+  margin: auto;
+  padding: 30px 20px 80px;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.pp-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.pp-intro {
+  text-align: center;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.pp-container h2 {
+  margin-top: 28px;
+  font-size: 18px;
+}
+
+.pp-container ul {
+  padding-left: 20px;
+}
+
+.pp-container li {
+  margin-bottom: 8px;
+}
+
+.pp-container a {
+  color: #e53935;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .pp-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .pp-header-right a {
+    margin-left: 10px;
+  }
+}
